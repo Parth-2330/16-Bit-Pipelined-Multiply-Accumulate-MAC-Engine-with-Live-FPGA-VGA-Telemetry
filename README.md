@@ -505,11 +505,7 @@ The design was also run on a Nexys A7-100T: echo test, full design with the Pyth
 
 ---
 
-## 16. Authors, license, citation
 
-**Authors:** `<names of the team members>` , `<department, college>` , guide: `<name>`
-
-**License:** `<choose one, for example MIT, and add a LICENSE file>`
 
 **Citation:**
 
